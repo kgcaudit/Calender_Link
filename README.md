@@ -3,6 +3,7 @@
 갤럭시·아이폰 공용 OLO 가족 캘린더 앱. 휴대폰의 캘린더 저장소(삼성 캘린더·아이폰 캘린더와 같은 곳)를 그대로 읽고 쓰며, Google과의 동기화는 OS가 맡는다. 디자인 기준은 [OLO-Design](https://github.com/kgcaudit/olo-design).
 
 ## 문서
+- **[인수인계 — 새 세션은 여기부터](docs/14-인수인계.md)**
 - [구상안](docs/OLO-Calendar-구상안.md)
 - [갤럭시·아이폰·Google 동기화 구조 조사](docs/01-동기화-구조-조사.md)
 - [필수 기능 선정](docs/02-필수기능-선정.md)
